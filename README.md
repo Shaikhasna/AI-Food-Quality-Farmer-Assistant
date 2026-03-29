@@ -183,12 +183,11 @@ HF_TOKEN="your_huggingface_token"
 ```
 ---
 
-## Installation
-
-```bash
-git clone https://github.com/YOUR_USERNAME/food-quality-ai.git
-cd food-quality-ai
+## How to Run
+```
 pip install -r requirements.txt
+python main.py
+
 ```
 # Running the Application
 streamlit run app.py
