@@ -1,12 +1,14 @@
 # AI Food Quality & Farmer Assistant
 
+📄 Published at IEEE 2026
+
 An AI-powered system for **food freshness detection, nutritional analysis, market price estimation, and agricultural assistance**.
 
 The project integrates **Computer Vision (CNN models)** with **Large Language Models (LLMs)** to create an intelligent system capable of assisting both **consumers and farmers**.
 
 ---
 
-# Overview
+## Overview
 
 This project demonstrates how modern AI techniques can be applied to agricultural and food systems.
 
@@ -16,6 +18,19 @@ The platform includes:
 - Nutrition analysis of detected food items
 - Market price estimation for produce
 - AI-powered farmer assistant chatbot
+
+---
+
+## Approach
+- CNN (MobileNetV2) for food classification
+- LLM for agricultural advisory
+
+---
+
+## Results
+- Accuracy: ~95%
+- Inference Latency: ~30ms
+- Dataset: 13K+ images
 
 ---
 
@@ -166,6 +181,18 @@ Add your HuggingFace API token:
 
 HF_TOKEN="your_huggingface_token"
 ```
+---
+
+## Installation
+
+```bash
+git clone https://github.com/YOUR_USERNAME/food-quality-ai.git
+cd food-quality-ai
+pip install -r requirements.txt
+```
+# Running the Application
+streamlit run app.py
+
 # Future Improvements
 
 - Potential future extensions include:
