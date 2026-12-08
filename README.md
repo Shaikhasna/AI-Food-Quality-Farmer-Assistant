@@ -1,6 +1,5 @@
 # AI Food Quality & Farmer Assistant
 
-📄 Published at IEEE 2026
 
 An AI-powered system for **food freshness detection, nutritional analysis, market price estimation, and agricultural assistance**.
 
